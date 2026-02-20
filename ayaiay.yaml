@@ -1,0 +1,53 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: policy-check
+  version: 1.0.0
+  display_name: Policen-Check & Vereinfachung
+  description: >-
+    Identifiziert Doppelversicherungen, unnoetige Bausteine und Unterdeckung.
+    Erstellt einen Vereinfachungsplan mit konkretem Umsetzungs-Fahrplan,
+    Kuendigungsfristen und Budget-Optimierung. Ziel: weniger Komplexitaet,
+    bessere Deckung, tiefere Kosten. Schweizer Kontext als Standard.
+  repository: https://github.com/philippfrenzel/policy-check
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+    - insurance
+    - policy-check
+    - optimization
+    - simplification
+    - swiss-finance
+    - versicherung
+    - doppelversicherung
+    - policen
+
+spec:
+  skills:
+    - name: policy-check
+      display_name: Policen-Check & Vereinfachung
+      description: >-
+        5-Phasen-Dialog: Policen-Inventar, Redundanz- & Effizienz-Analyse,
+        Konsolidierungs- & Vereinfachungsplan, Umsetzungs-Fahrplan mit
+        Kuendigungsfristen, Bericht mit Vorher/Nachher-Vergleich.
+      path: ./skills/SKILL.md
+      tags:
+        - policen-check
+        - vereinfachung
+        - doppelversicherung
+        - optimierung
+
+  instructions:
+    - name: swiss-policy-optimization
+      display_name: Schweizer Policen-Optimierungs-Referenzdaten
+      description: >-
+        Doppeldeckungs-Matrix, unnoetige Bausteine, Franchise-Optimierung,
+        Buendel-Rabatte, Kapital-LV-Analyse, Zahlungsrhythmus, Selbstbehalt,
+        Review-Kalender, Vergleichsportale.
+      path: ./references/swiss-policy-optimization.md
+      tags:
+        - referenz
+        - schweiz
+        - versicherung
+        - optimierung
